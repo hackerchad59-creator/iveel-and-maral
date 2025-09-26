@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iveel and Maral</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#ff6fa3;
+      --red:#ff2d55;
+      --black:#0b0b0c;
+      --glass: rgba(255,255,255,0.06);
+      --card-shadow: 0 10px 30px rgba(11,11,12,0.45);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Poppins',system-ui,Segoe UI,Roboto,Arial;
+      background: url('ma.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color:#fff;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding-bottom:80px;
+      backdrop-filter: brightness(0.9);
+    }
+    .container{width:min(1100px,94%);margin:32px auto;background:rgba(0,0,0,0.55);padding:20px;border-radius:16px;box-shadow:var(--card-shadow)}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.2)}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand h1{margin:0;font-size:28px;font-weight:800;background:linear-gradient(90deg,var(--pink),var(--red));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .brand .logo{width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--glass);border-radius:12px;box-shadow:var(--card-shadow)}
+    main h2{margin-top:20px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 20s-6.5-4.4-9-7.2C-0.2 7.2 3 3 7.6 5.3 9.4 6.3 12 9.2 12 9.2s2.6-2.9 4.4-3.9C21 3 24.2 7.2 21 12.8 18.5 15.6 12 20 12 20z" fill="#fff" opacity="0.95"/></svg>
+        </div>
+        <div>
+          <h1>Iveel and Maral</h1>
+          <div style="opacity:.6;font-size:13px">Red • Black • Pink</div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h2>Hello, this is your Love Page ❤️</h2>
+      <p>Sain Maral aa? Bi ene site iig zovhon chamd zoriulav</p>
+    </main>
+  </div>
+</body>
+</html>
